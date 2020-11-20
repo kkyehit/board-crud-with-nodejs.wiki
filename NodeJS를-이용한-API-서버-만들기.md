@@ -2,7 +2,7 @@
 - Javascript는 web browser에서 javascript 엔진에 의해 실행되는 코드이다.
 - javascript 엔진에는 Chrome에서 사용하는 V8, safari에서 사용하는 Webkit, firefox에서 사용하는 SpikerMonky 등이 있다.
 - NodeJS는 V8 엔진에 event driven I/O 와 CommonJS 명세를 이용하여 만들어 졌다.
-  - 
+  - CommonJS는 JavaScript를 범용적인 언어로 하기 위한 조직으로 JavaScript를 모듈화 한다.
 
 
 
